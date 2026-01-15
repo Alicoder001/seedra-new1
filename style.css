@@ -1,0 +1,154 @@
+/* @import url("https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  font-family: "Lexend";
+  height: 100%;
+  color: #1f2533;
+  font-size: 14px;
+}
+
+ul,
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1440px;
+  width: 100%;
+  padding: 0 165px;
+  margin: 0 auto;
+} */
+
+@media screen and (max-width: 1440px) {
+  .container {
+    padding: 0 80px;
+  }
+}
+
+@media screen and (max-width: 1260px) {
+  .logo {
+    display: flex;
+    align-items: center;
+  }
+  .logo img {
+    width: 80px;
+    height: auto;
+  }
+  .header-nav ul {
+    gap: 6px;
+  }
+  .header-nav li + li {
+    padding-left: 5px;
+  }
+  .social {
+    margin-left: 13px;
+  }
+  .search {
+    width: 180px;
+    padding: 6px 12px;
+  }
+  .utils {
+    gap: 8px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .container {
+    padding: 0 40px;
+  }
+  .social {
+    display: none;
+  }
+  .search {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    justify-content: center;
+  }
+  .search input {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .logo {
+    width: 97px;
+  }
+  .header-nav {
+    display: none;
+  }
+  .search {
+    display: none;
+  }
+  .utils {
+    align-items: center;
+  }
+  .utils-img {
+    border: 1px solid #efefef;
+    border-radius: 50%;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .hamburger {
+    display: block;
+    margin-left: 16px;
+  }
+
+  .hero-wrapper {
+    padding: 24px 36px;
+    background-image: url("./images/leaf-mini-left.png"),
+      url("./images/seed-mini.png"), url("./images/leaf-mini-right-top.png"),
+      url("./images/leaf-mini-blur.png"),
+      url("./images/leaf-mini-right-middle.png"),
+      url("./images/leaf-mini-right.png");
+    background-position: left 0 top 134px, center top 204px,
+      right 57px top 194px, right 62px bottom 267px, right 22px top 262px,
+      right 0 top 220px;
+  }
+
+  .info-cost-top {
+    display: flex;
+    align-items: center;
+    margin-bottom: 22px;
+  }
+
+  .info-cost-top h2 {
+    color: #e55c5c;
+  }
+
+  .info h1 {
+    font-size: 32px;
+    line-height: 36px;
+    margin-bottom: 300px;
+  }
+
+  .info p {
+    font-size: 14px;
+    line-height: 28px;
+  }
+}
+@media screen and (max-width: 550px) {
+  .logo {
+    margin-left: 18px;
+  }
+  .container {
+    padding: 0 15px;
+  }
+}
